@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub | About</title>
+    <style>
+        * {margin: 0;padding: 0;box-sizing: border-box;}
+        body {font-family: Arial, sans-serif;background-color: #f5f4ee;color: #343d35;line-height: 1.7;}
+        /* Navigation */
+        nav {background-color: #354b3e;padding: 18px 8%;display: flex;
+            justify-content: space-between;align-items: center;}
+        nav h2 {color: white;}
+        nav a {color: white;text-decoration: none;margin-left: 25px;}
+        nav a:hover {color: #c8d3bd;}
+        /* About Section */
+        .about {max-width: 800px;margin: 65px auto;padding: 40px;
+            background-color: white;border-radius: 9px;border-left: 5px solid #789078;}
+        .about h1 {color: #354b3e;margin-bottom: 20px;font-size: 32px;}
+        .about p {margin-bottom: 18px;color: #626b61;}
+        .about h3 {color: #496b55;margin: 22px 0 10px;}
+        .about ul {padding-left: 25px;}
+        .about li {margin-bottom: 8px;}
+        .btn {display: inline-block;margin-top: 20px;padding: 11px 23px;
+            background-color: #496b55;color: white;text-decoration: none;border-radius: 5px;}
+        .btn:hover {background-color: #354b3e;}
+        /* Footer */
+        footer {background-color: #354b3e;color: white;text-align: center;padding: 20px;}
+        @media (max-width: 600px) {
+            nav {flex-direction: column;gap: 12px;}
+            nav a {margin: 0 8px;}
+            .about {margin: 30px 15px;padding: 25px;}}
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Student Hub</h2>
+        <div><a href="/">Home</a><a href="/about">About</a></div>
+    </nav>
+    <!-- About Content -->
+    <section class="about">
+        <h1>About Student Hub</h1>
+        <p>Student Hub is a simple educational website developed using Python Flask. It provides 
+            information about learning, technology and academic development.</p>
+        <p>The main purpose of this website is to demonstrate how a Python backend can connect 
+            with HTML webpages using Flask routing and templates.</p>
+        <h3>Technologies Used</h3>
+        <ul><li>Python</li><li>Flask Framework</li><li>HTML5</li><li>CSS3</li></ul>
+        <h3>Our Objective</h3>
+        <p>To provide a simple and organized platform that demonstrates 
+            the basic working of backend web development.</p>
+        <a href="/" class="btn">Back to Home</a>
+    </section>
+    <footer><p>&copy; 2026 Student Hub. All Rights Reserved.</p></footer>
+</body>
+</html>

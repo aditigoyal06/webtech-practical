@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub | Home</title>
+    <style>
+        * {margin: 0;padding: 0;box-sizing: border-box;}
+        body {font-family: Arial, sans-serif;background-color: #f5f4ee;color: #343d35;line-height: 1.6;}
+        /* Navigation */
+        nav {background-color: #354b3e;padding: 18px 8%;display: flex;
+            justify-content: space-between;align-items: center;}
+        nav h2 {color: #f5f4ee;font-size: 23px;}
+        nav a {color: white;text-decoration: none;margin-left: 25px;}
+        nav a:hover {color: #c8d3bd;}
+        /* Hero Section */
+        .hero {background-color: #e4e9df;padding: 75px 10%;text-align: center;}
+        .hero h1 {font-size: 38px;color: #354b3e;margin-bottom: 15px;}
+        .hero p {font-size: 17px;max-width: 650px;margin: auto;color: #59645a;}
+        .btn {display: inline-block;margin-top: 25px;padding: 12px 25px;
+            background-color: #496b55;color: white;text-decoration: none;border-radius: 5px;}
+        .btn:hover {background-color: #354b3e;}
+        /* Information Section */
+        .container {max-width: 1000px;margin: 45px auto;padding: 0 20px;}
+        .container h2 {text-align: center;color: #354b3e;margin-bottom: 25px;}
+        .cards {display: grid;grid-template-columns: repeat(3, 1fr);gap: 22px;}
+        .card {background-color: white;padding: 28px 20px;border-radius: 8px;
+            border: 1px solid #e1e3da;text-align: center;}
+        .card h3 {color: #496b55;margin-bottom: 12px;}
+        .card p {color: #626b61;font-size: 15px;}
+        footer {background-color: #354b3e;color: white;text-align: center;padding: 20px;margin-top: 50px;}
+        /* Responsive Design */
+        @media (max-width: 650px) {
+            nav {flex-direction: column;gap: 12px;}
+            nav a {margin: 0 8px;}
+            .hero h1 {font-size: 29px;}
+            .cards {grid-template-columns: 1fr;}}
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Student Hub</h2>
+        <div><a href="/">Home</a><a href="/about">About</a></div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Student Hub</h1>
+        <p>A simple platform designed to provide information about student learning, 
+            academic activities and educational development.</p>
+        <a href="/about" class="btn">Explore More</a>
+    </section>
+    <!-- Information Section -->
+    <div class="container">
+        <h2>What We Offer</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Learning</h3>
+                <p>Explore different subjects and developnew technical skills.</p>
+            </div>
+            <div class="card">
+                <h3>Technology</h3>
+                <p>Learn about programming, web developmentand modern technologies.</p>
+            </div>
+            <div class="card">
+                <h3>Development</h3>
+                <p>Improve knowledge through practical projects and activities.</p>
+            </div>
+        </div>
+    </div>
+    <footer><p>&copy; 2026 Student Hub. All Rights Reserved.</p></footer>
+</body>
+</html>
